@@ -1,4 +1,3 @@
-```markdown
 # Асинхронный парсер PEP
 
 Парсер на базе фреймворка Scrapy собирает информацию обо всех документах
@@ -135,4 +134,3 @@ CSV-файла: актуальный файл со списком PEP и акт�
 Лисицын Илья  
 Telegram: [@Lisichkinc](https://t.me/Lisichkinc)  
 Email: ilya.fox.07@inbox.ru
-```
