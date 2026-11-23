@@ -1,10 +1,10 @@
-"""Описание Item для хранения данных одного PEP-документа."""
+"""Поля данных отдельного документа PEP."""
 
 import scrapy
 
 
 class PepParseItem(scrapy.Item):
-    """Хранит номер, название и текущий статус PEP."""
+    """Представляет номер, название и статус PEP."""
 
     number = scrapy.Field()
     name = scrapy.Field()
