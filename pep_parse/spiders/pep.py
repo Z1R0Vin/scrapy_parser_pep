@@ -11,7 +11,7 @@ class PepSpider(scrapy.Spider):
     """Обходит числовой индекс и страницы отдельных PEP."""
 
     name = "pep"
-    allowed_domains = ["peps.python.org"]
+    allowed_domains = ('peps.python.org',)
     start_urls = ["https://peps.python.org/"]
 
     def parse(self, response):
